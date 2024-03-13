@@ -33,6 +33,10 @@ We will test the code with a sample dataset that will be provided in the repo co
 | Content Cell  | Content Cell  | | | | |
 | Content Cell  | Content Cell  | | | | |
 
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
 
   
 
