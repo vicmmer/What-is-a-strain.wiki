@@ -12,7 +12,9 @@ Different species exhibit varying thresholds of Average Nucleotide Identity (ANI
 
 ## Goals 
 **Goal:** The goal of this project is to develop an efficient Python pipeline enabling users to analyze Illumina sequencing data effortlessly. By simply providing a directory containing raw reads for two sample strains and a corresponding metadata file, users can determine whether the strains are identical.
+
 **Sub-goal:** Rather than automating comparisons across all samples indiscriminately, the pipeline will compare one designated sample against others within the directory. ANI values will be generated for each comparison, iterating through all samples in the directory. These ANI values will then be cross-referenced to establish a basic phylogenetic relationship based on sample similarity. This approach has potential implications for elucidating evolutionary connections between samples initially perceived as similar strains, offering valuable insights for virus cataloging endeavors.
+
 **Non-goal:** This pipeline will look at two samples and compare. It will not automate comparisons between ALL samples in a provided directory (this would be too multidimensional and likely overkill for this project). Only two samples at a time provided by the user will be analyzed. 
 
 ## Proposed Solution 
