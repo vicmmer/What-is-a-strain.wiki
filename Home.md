@@ -28,16 +28,7 @@ We will test the code with a sample dataset that will be provided in the repo co
 
 
 ## Milestones 
-|   Week   | Notable Happenings | Vic | Adri | Ali | Anmol |
-| ------   | ------------------ | --- | ---- | --- | ----- |
-| March 13 | Meeting with Dr. P |     |      |     |       |
-| March 20 |                    |     |      |     |       |
-| March 27 |                    |     |      |     |       |
-| April 3  |                    |     |      |     |       |
-| April 10 |                    |     |      |     |       |
-| April 17 |                    |     |      |     |       |
-| April 24 |                    |     |      |     |       |
-| May 1    |                    |     |      |     |       |
+
 
   
 
