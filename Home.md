@@ -33,9 +33,10 @@ We will test the code with a sample dataset that will be provided in the repo co
 | March 3 | Spring Break  |Spring Break |Spring Break | Spring Break| Spring Break|
 | March 13 | Meeting with Dr. Putonti  |Work on Design Document - Github |Work on Design Document - Github |Work on design doc  | Work on design doc |
 | March 20 | First presentation due |Work on and practice presentation| Work on and practice presentation | Work on and practice presentation|Work on and practice presentation|
-| March 27 | 
-| April 3 | 
-| April 10 | 
+| March 27 | GitHub repo check #1 due |Fine-tune Github Wiki |Upload sample data to repo | Upload stats code (R) to repo | Upload subsampling code to repo (python) |
+| April 3 | 5-min Group Progress Presentation #1 | Blend python + R code | Blend python + R code | Blend python + R code | Blend python + R code | 
+| April 10 | GitHub repo check #2 Due,5-min Group Progress Presentation #2 | Work on automating pipeline and comment code
+
 | April 17 | 
 | April 24 | 
 | May 1 | 
