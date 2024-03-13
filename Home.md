@@ -28,6 +28,10 @@ We will test the code with a sample dataset that will be provided in the repo co
 
 
 ## Milestones 
+| Week  | Notable Happenings | Vic | Adri | Ali | Anmol |
+| ------------- | ------------- | --- | --- | --- | --- | --- |
+| Content Cell  | Content Cell  | | | | |
+| Content Cell  | Content Cell  | | | | |
 
 
   
