@@ -26,5 +26,11 @@ We will test the code with a sample dataset that will be provided in the repo co
 
 
 ## Milestones 
+| Week  | Notable Happenings | Vic | Adri | Ali | Anmol |
+| ------------- | ------------- |
+| March 13 | Content Cell  |
+| March 20 | Content Cell  |
+| March 27 |
+
 
 
