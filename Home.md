@@ -37,7 +37,6 @@ We will test the code with a sample dataset that will be provided in the repo co
 | April 3 | 5-min Group Progress Presentation #1 | Blend python + R code | Blend python + R code | Blend python + R code | Blend python + R code | 
 | April 10 | GitHub repo check #2 Due,5-min Group Progress Presentation #2 | Work on automating pipeline and comment code| Work on automating pipeline and comment code | Work on automating pipeline and comment code | Work on automating pipeline and comment code | 
 | April 17 | Rough Draft Application Note | Work on App Note and presentation and finalize README |Work on App Note and presentation and finalize README |Work on App Note and presentation and finalize README |Work on App Note and presentation and finalize README |
-
 | April 24 | 
 | May 1 | 
 
