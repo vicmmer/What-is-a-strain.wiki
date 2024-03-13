@@ -31,8 +31,8 @@ We will test the code with a sample dataset that will be provided in the repo co
 | Week  | Notable Happenings | Vic | Adri | Ali | Anmol |
 | --- | --- | --- | --- | --- | --- |
 | March 3 | Spring Break  |Spring Break |Spring Break | Spring Break| Spring Break|
-| March 13 | Content Cell  | | | | |
-| March 20 | 
+| March 13 | Meeting with Dr. Putonti  |Work on Design Document - Github |Work on Design Document - Github |Work on design doc  | Work on design doc |
+| March 20 | First presentation due |Work on and practice presentation| Work on and practice presentation | Work on and practice presentation|Work on and practice presentation|
 | March 27 | 
 | April 3 | 
 | April 10 | 
