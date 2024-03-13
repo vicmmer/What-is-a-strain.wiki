@@ -20,6 +20,10 @@ Our proposed solution entails constructing a streamlined pipeline designed to an
 
 The pipeline will generate a comprehensive statistical report alongside graphical representations of the results. These visualizations will empower users to discern matches—indicating identical strains—while providing robust statistical support. By offering a blend of quantitative analysis and intuitive visuals, our solution aims to enhance the user's ability to identify strain matches effectively.
 
+We will test the code with a sample dataset that will be provided in the repo containing the genomes of 6 different bacterial strains. The pipeline is broken down into four steps: subsampling of the genome, calculating distribution of ANI values, writing statistical reports, and comparing against other genomes. 
+![image](https://github.com/vicmmer/What-is-a-strain---Short-Read-Approach-approach/assets/65916041/1290b8a5-7945-46d4-a632-ac08b5a98dfe)
+
+
 ## Milestones 
 
 
