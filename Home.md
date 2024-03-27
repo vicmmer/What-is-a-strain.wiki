@@ -31,7 +31,7 @@ Below is an updated workflow chart that we hope to employ for the duration of ou
 <img width="644" alt="Screenshot 2024-03-27 at 1 52 41 PM" src="https://github.com/vicmmer/What-is-a-strain/assets/104623187/79b9f10c-1c76-405a-9d0a-9109197a0fbf">
 
 
-The project workflow that has been completed as of 03-27-2024 includes a majority of the python script which will parse an argument by the user with raw sequence files from the SRA database, and then utilize SPAdes to assemble the sequences to match the same number of contigs that of the putonti lab recorded in their paper. As of 03-27-2024, we are currently working on a fragmentation protocol to split the sequence into 500 bp fragments as this is a short-read project
+The project workflow that has been completed as of 03-27-2024 includes a majority of the python script which will parse an argument by the user with raw sequence files from the SRA database, and then utilize SPAdes to assemble the sequences to match the same number of contigs that of the Putonti lab recorded in their paper. As of 03-27-2024, we are currently working on a fragmentation protocol to split the sequence into 500 bp fragments as this is a short-read project. A meeting was held with Dr. Banerjee to discuss the statistical implementation which was desired by her in this project.
 
 ## Milestones 
 | Week  | Notable Happenings | Vic | Adri | Ali | Anmol |
