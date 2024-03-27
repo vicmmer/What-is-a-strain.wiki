@@ -26,6 +26,11 @@ We will test the code with a sample dataset that will be provided in the repo co
 
 ![image](https://github.com/vicmmer/What-is-a-strain---Short-Read-Approach-approach/assets/65916041/1290b8a5-7945-46d4-a632-ac08b5a98dfe)
 
+Below is an updated workflow chart that we hope to employ for the duration of our pipeline project. 
+
+![](https://drive.google.com/file/d/1n_hxIoglZuyWfOEW2mRhUeOC3QClAKi_/view?usp=sharing)
+
+The project workflow that has been completed as of 03-27-2024 includes a majority of the python script which will parse an argument by the user with raw sequence files from the SRA database, and then utilize SPAdes to assemble the sequences to match the same number of contigs that of the putonti lab recorded in their paper. As of 03-27-2024, we are currently working on a fragmentation protocol to split the sequence into 500 bp fragments as this is a short-read project
 
 ## Milestones 
 | Week  | Notable Happenings | Vic | Adri | Ali | Anmol |
